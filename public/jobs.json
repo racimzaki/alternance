@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T00:37:13.341Z",
-  "count": 75,
+  "generatedAt": "2026-11-29T08:44:45.571Z",
+  "count": 76,
   "jobs": [
     {
       "id": 1338354910,
@@ -145,6 +145,23 @@
       "matchScore": 53,
       "status": "active",
       "source": "SmartRecruiters"
+    },
+    {
+      "id": 560976252,
+      "company": "BNP Paribas",
+      "title": "IT Owner Squad API Orchestrator - H/F",
+      "location": "Levallois-Perret, Île-de-France, France",
+      "contractType": "Alternance",
+      "publishedAt": "2026-11-25",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/it-owner-squad-api-orchestrator-h-f",
+      "category": "Product",
+      "remote": true,
+      "skills": [
+        "Agile"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "BNP Paribas Careers"
     },
     {
       "id": 1214368237,
