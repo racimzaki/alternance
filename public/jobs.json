@@ -1,7 +1,128 @@
 {
-  "generatedAt": "2026-11-30T08:18:37.537Z",
+  "generatedAt": "2026-11-30T22:31:33.921Z",
   "count": 76,
   "jobs": [
+    {
+      "id": 350842288,
+      "company": "Wavestone",
+      "title": "Stage de fin d'études - Consultant·e Data et AI Engineer (H/F)",
+      "location": "Puteaux",
+      "contractType": "Full-time",
+      "publishedAt": "2026-11-30T16:40:15.659Z",
+      "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164354862-stage-de-fin-d-etudes-consultant-e-data-et-ai-engineer-h-f-?oga=true",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "Python"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 350820147,
+      "company": "Wavestone",
+      "title": "Stage de fin d'études - Consultant·e AI et Data Platform (H/F)",
+      "location": "Puteaux",
+      "contractType": "Full-time",
+      "publishedAt": "2026-11-30T16:40:07.021Z",
+      "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164355079-stage-de-fin-d-etudes-consultant-e-ai-et-data-platform-h-f-?oga=true",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "À analyser"
+      ],
+      "matchScore": 50,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 1891653182,
+      "company": "Devoteam",
+      "title": "Directeur / Partner - expertise SAP (H/F)",
+      "location": "Levallois-Perret",
+      "contractType": "Full-time",
+      "publishedAt": "2026-11-30T15:06:06.907Z",
+      "url": "https://jobs.smartrecruiters.com/Devoteam/744000164328249-directeur-partner-expertise-sap-h-f-?oga=true",
+      "category": "SI",
+      "remote": false,
+      "skills": [
+        "Excel",
+        "SAP"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 1391980694,
+      "company": "Sopra Steria",
+      "title": "Tech Lead - Défense & Sécurité - Lille",
+      "location": "Villeneuve-d'Ascq",
+      "contractType": "Full-time",
+      "publishedAt": "2026-11-30T09:30:17.979Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164255579-tech-lead-defense-securite-lille?oga=true",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "Excel"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 379472393,
+      "company": "Wavestone",
+      "title": "IA & SI – Consultant·e Junior - CTO Advisory - stage de fin d'études",
+      "location": "Paris",
+      "contractType": "Intern",
+      "publishedAt": "2026-11-30T09:26:05.133Z",
+      "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164254769-ia-si-consultant-e-junior-cto-advisory-stage-de-fin-d-etudes?oga=true",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "Excel"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 918283661,
+      "company": "BNP Paribas",
+      "title": "Product designer H/F",
+      "location": "Paris, Île-de-France, France",
+      "contractType": "Alternance",
+      "publishedAt": "2026-11-30",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/product-designer-h-f-2",
+      "category": "Product",
+      "remote": true,
+      "skills": [
+        "Excel",
+        "SAP"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "BNP Paribas Careers"
+    },
+    {
+      "id": 1864987794,
+      "company": "BNP Paribas",
+      "title": "Stage - Assistant Projet Diversité, Inclusion & Care H/F",
+      "location": "Nanterre, Île-de-France, France",
+      "contractType": "Alternance",
+      "publishedAt": "2026-11-30",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-assistant-projet-diversite-inclusion-care-h-f",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "Excel"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "BNP Paribas Careers"
+    },
     {
       "id": 1338354910,
       "company": "Sopra Steria",
@@ -108,109 +229,6 @@
         "À analyser"
       ],
       "matchScore": 50,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 1091797382,
-      "company": "Devoteam",
-      "title": "Directeur / Partner - expertise SAP (H/F)",
-      "location": "Levallois-Perret",
-      "contractType": "Full-time",
-      "publishedAt": "2026-11-25T09:57:12.739Z",
-      "url": "https://jobs.smartrecruiters.com/Devoteam/744000163645509-directeur-partner-expertise-sap-h-f-?oga=true",
-      "category": "SI",
-      "remote": false,
-      "skills": [
-        "Excel",
-        "SAP"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 560976252,
-      "company": "BNP Paribas",
-      "title": "IT Owner Squad API Orchestrator - H/F",
-      "location": "Levallois-Perret, Île-de-France, France",
-      "contractType": "Alternance",
-      "publishedAt": "2026-11-25",
-      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/it-owner-squad-api-orchestrator-h-f",
-      "category": "Product",
-      "remote": true,
-      "skills": [
-        "Agile"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "BNP Paribas Careers"
-    },
-    {
-      "id": 1983635532,
-      "company": "BNP Paribas",
-      "title": "Portzamparc Gestion Stage - Assistant gérant et Analyste buy-side H/F - Nantes",
-      "location": "Nantes, Pays de la Loire, France",
-      "contractType": "Alternance",
-      "publishedAt": "2026-11-25",
-      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/portzamparc-gestion-stage-assistant-gerant-et-analyste-buy-side-h-f-nantes",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "À analyser"
-      ],
-      "matchScore": 50,
-      "status": "active",
-      "source": "BNP Paribas Careers"
-    },
-    {
-      "id": 1214368237,
-      "company": "Wavestone",
-      "title": "Stage de fin d'études - Consultant·e Data et AI Engineer (H/F)",
-      "location": "Puteaux",
-      "contractType": "Full-time",
-      "publishedAt": "2026-11-24T08:28:35.765Z",
-      "url": "https://jobs.smartrecruiters.com/Wavestone1/744000163403409-stage-de-fin-d-etudes-consultant-e-data-et-ai-engineer-h-f-?oga=true",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "Python"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 1269716009,
-      "company": "Wavestone",
-      "title": "IA & SI – Consultant·e Junior - CTO Advisory - stage de fin d'études",
-      "location": "Paris",
-      "contractType": "Intern",
-      "publishedAt": "2026-11-23T13:41:05.731Z",
-      "url": "https://jobs.smartrecruiters.com/Wavestone1/744000163225829-ia-si-consultant-e-junior-cto-advisory-stage-de-fin-d-etudes?oga=true",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "Excel"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 477601717,
-      "company": "Sopra Steria",
-      "title": "Tech Lead - Défense & Sécurité - Lille",
-      "location": "Villeneuve-d'Ascq",
-      "contractType": "Full-time",
-      "publishedAt": "2026-11-23T09:28:37.248Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000163172188-tech-lead-defense-securite-lille?oga=true",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "Excel"
-      ],
-      "matchScore": 53,
       "status": "active",
       "source": "SmartRecruiters"
     },
@@ -1173,23 +1191,6 @@
       "contractType": "Intern",
       "publishedAt": "2026-07-29T12:45:54.178Z",
       "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140456190-stage-panorama-start-ups-cyber-en-france-quelle-est-la-pepite-de-demain-?oga=true",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "À analyser"
-      ],
-      "matchScore": 50,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 1230265872,
-      "company": "Wavestone",
-      "title": "Stage de fin d'études - Consultant·e AI et Data Platform (H/F)",
-      "location": "Puteaux",
-      "contractType": "Full-time",
-      "publishedAt": "2026-07-29T10:49:57.937Z",
-      "url": "https://jobs.smartrecruiters.com/Wavestone1/744000140435549-stage-de-fin-d-etudes-consultant-e-ai-et-data-platform-h-f-?oga=true",
       "category": "Autre",
       "remote": false,
       "skills": [
