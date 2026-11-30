@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T00:11:20.325Z",
+  "generatedAt": "2026-11-30T08:18:37.537Z",
   "count": 76,
   "jobs": [
     {
@@ -76,23 +76,6 @@
       "source": "SmartRecruiters"
     },
     {
-      "id": 2111166189,
-      "company": "BNP Paribas",
-      "title": "Stage - ESG Reporting & Data F/H",
-      "location": "Puteaux, Île-de-France, France",
-      "contractType": "Alternance",
-      "publishedAt": "2026-11-26",
-      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-esg-reporting-data-f-h",
-      "category": "BI",
-      "remote": false,
-      "skills": [
-        "Excel"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "BNP Paribas Careers"
-    },
-    {
       "id": 1653454434,
       "company": "BNP Paribas",
       "title": "Data Quality Analyst confirmé H/F",
@@ -160,6 +143,23 @@
         "Agile"
       ],
       "matchScore": 53,
+      "status": "active",
+      "source": "BNP Paribas Careers"
+    },
+    {
+      "id": 1983635532,
+      "company": "BNP Paribas",
+      "title": "Portzamparc Gestion Stage - Assistant gérant et Analyste buy-side H/F - Nantes",
+      "location": "Nantes, Pays de la Loire, France",
+      "contractType": "Alternance",
+      "publishedAt": "2026-11-25",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/portzamparc-gestion-stage-assistant-gerant-et-analyste-buy-side-h-f-nantes",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "À analyser"
+      ],
+      "matchScore": 50,
       "status": "active",
       "source": "BNP Paribas Careers"
     },
