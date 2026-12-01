@@ -1,7 +1,79 @@
 {
-  "generatedAt": "2026-11-30T22:31:33.921Z",
-  "count": 76,
+  "generatedAt": "2026-12-01T11:47:10.206Z",
+  "count": 77,
   "jobs": [
+    {
+      "id": 1474946706,
+      "company": "Sopra Steria",
+      "title": "Reconversion Ingénieur(e) Informatique Java - Transport - Nantes",
+      "location": "Saint-Herblain",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-01T10:09:53.152Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164520378-reconversion-ingenieur-e-informatique-java-transport-nantes?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "Java"
+      ],
+      "matchScore": 50,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 1474265419,
+      "company": "Sopra Steria",
+      "title": "Reconversion Ingénieur(e) Informatique Java - Services Publics - Nantes",
+      "location": "Saint-Herblain",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-01T10:04:12.226Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164518798-reconversion-ingenieur-e-informatique-java-services-publics-nantes?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "Java"
+      ],
+      "matchScore": 50,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 1473215724,
+      "company": "Sopra Steria",
+      "title": "Ingénieur(e) DevOps - Infrastructure - Lille",
+      "location": "Villeneuve-d'Ascq",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-01T09:02:30.640Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164504004-ingenieur-e-devops-infrastructure-lille?oga=true",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "SQL",
+        "Agile",
+        "Scrum"
+      ],
+      "matchScore": 58,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 1653454434,
+      "company": "BNP Paribas",
+      "title": "Data Quality Analyst confirmé H/F",
+      "location": "Boulogne-Billancourt, Île-de-France, France",
+      "contractType": "Alternance",
+      "publishedAt": "2026-12-01",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/data-quality-analyst-confirme-bi-data-visualisation-h-f",
+      "category": "Data",
+      "remote": true,
+      "skills": [
+        "SQL",
+        "Python",
+        "Tableau"
+      ],
+      "matchScore": 95,
+      "status": "active",
+      "source": "BNP Paribas Careers"
+    },
     {
       "id": 350842288,
       "company": "Wavestone",
@@ -87,24 +159,6 @@
       "matchScore": 53,
       "status": "active",
       "source": "SmartRecruiters"
-    },
-    {
-      "id": 918283661,
-      "company": "BNP Paribas",
-      "title": "Product designer H/F",
-      "location": "Paris, Île-de-France, France",
-      "contractType": "Alternance",
-      "publishedAt": "2026-11-30",
-      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/product-designer-h-f-2",
-      "category": "Product",
-      "remote": true,
-      "skills": [
-        "Excel",
-        "SAP"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "BNP Paribas Careers"
     },
     {
       "id": 1864987794,
@@ -195,25 +249,6 @@
       "matchScore": 56,
       "status": "active",
       "source": "SmartRecruiters"
-    },
-    {
-      "id": 1653454434,
-      "company": "BNP Paribas",
-      "title": "Data Quality Analyst confirmé H/F",
-      "location": "Boulogne-Billancourt, Île-de-France, France",
-      "contractType": "Alternance",
-      "publishedAt": "2026-11-26",
-      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/data-quality-analyst-confirme-bi-data-visualisation-h-f",
-      "category": "Data",
-      "remote": true,
-      "skills": [
-        "SQL",
-        "Python",
-        "Tableau"
-      ],
-      "matchScore": 95,
-      "status": "active",
-      "source": "BNP Paribas Careers"
     },
     {
       "id": 1960361329,
@@ -502,25 +537,6 @@
         "Java"
       ],
       "matchScore": 73,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 2047121362,
-      "company": "Sopra Steria",
-      "title": "Ingénieur(e) DevOps - Infrastructure - Lille",
-      "location": "Villeneuve-d'Ascq",
-      "contractType": "Full-time",
-      "publishedAt": "2026-11-09T13:46:28.407Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000160618619-ingenieur-e-devops-infrastructure-lille?oga=true",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "SQL",
-        "Agile",
-        "Scrum"
-      ],
-      "matchScore": 58,
       "status": "active",
       "source": "SmartRecruiters"
     },
