@@ -1,7 +1,27 @@
 {
-  "generatedAt": "2026-12-01T11:47:10.206Z",
-  "count": 77,
+  "generatedAt": "2026-12-02T10:49:28.739Z",
+  "count": 78,
   "jobs": [
+    {
+      "id": 1535125420,
+      "company": "Sopra Steria",
+      "title": "Développeur/se Java - Défense & Sécurité – Lille",
+      "location": "Villeneuve-d'Ascq",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-02T09:47:36.395Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164755453-developpeur-se-java-defense-securite-lille?oga=true",
+      "category": "Product",
+      "remote": false,
+      "skills": [
+        "SQL",
+        "Agile",
+        "Jira",
+        "Java"
+      ],
+      "matchScore": 73,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
     {
       "id": 1474946706,
       "company": "Sopra Steria",
@@ -54,6 +74,25 @@
       "matchScore": 58,
       "status": "active",
       "source": "SmartRecruiters"
+    },
+    {
+      "id": 71152236,
+      "company": "BNP Paribas",
+      "title": "Stage - Business Analyst Risque de Crédit (RWA & ECL) OPTIMA H/F",
+      "location": "Paris, Île-de-France, France",
+      "contractType": "Alternance",
+      "publishedAt": "2026-12-01",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-business-analyst-risque-de-credit-rwa-ecl-optima-h-f",
+      "category": "Business Analyst",
+      "remote": true,
+      "skills": [
+        "SQL",
+        "Excel",
+        "Agile"
+      ],
+      "matchScore": 86,
+      "status": "active",
+      "source": "BNP Paribas Careers"
     },
     {
       "id": 1653454434,
@@ -517,26 +556,6 @@
         "À analyser"
       ],
       "matchScore": 75,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 1215151025,
-      "company": "Sopra Steria",
-      "title": "Développeur/se Java - Défense & Sécurité – Lille",
-      "location": "Villeneuve-d'Ascq",
-      "contractType": "Full-time",
-      "publishedAt": "2026-11-13T07:51:10.501Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000161434303-developpeur-se-java-defense-securite-lille?oga=true",
-      "category": "Product",
-      "remote": false,
-      "skills": [
-        "SQL",
-        "Agile",
-        "Jira",
-        "Java"
-      ],
-      "matchScore": 73,
       "status": "active",
       "source": "SmartRecruiters"
     },
