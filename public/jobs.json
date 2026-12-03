@@ -1,7 +1,194 @@
 {
-  "generatedAt": "2026-12-02T10:49:28.739Z",
-  "count": 78,
+  "generatedAt": "2026-12-03T13:21:15.027Z",
+  "count": 86,
   "jobs": [
+    {
+      "id": 2074648840,
+      "company": "Sopra Steria",
+      "title": "Alternance - PMO / Assistant(e) Chef(fe) de Projet - Spatial - Toulouse",
+      "location": "Toulouse",
+      "contractType": "Intern",
+      "publishedAt": "2026-12-03T13:01:19.545Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165033468-alternance-pmo-assistant-e-chef-fe-de-projet-spatial-toulouse?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "À analyser"
+      ],
+      "matchScore": 60,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 232542347,
+      "company": "Wavestone",
+      "title": "Stage de fin d'études - Consultant.e Financial Services / Terrain d’Expertise Agile & Operating Model",
+      "location": "Paris",
+      "contractType": "Intern",
+      "publishedAt": "2026-12-02T13:59:51.891Z",
+      "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164797826-stage-de-fin-d-etudes-consultant-e-financial-services-terrain-d-expertise-agile-operating-model?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "Agile"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 232512468,
+      "company": "Wavestone",
+      "title": "Stage de fin d'études - Consultant.e Financial Services / Terrain d’Expertise CIB (Corporate Investment Banking)",
+      "location": "Paris",
+      "contractType": "Intern",
+      "publishedAt": "2026-12-02T13:58:33.467Z",
+      "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164798851-stage-de-fin-d-etudes-consultant-e-financial-services-terrain-d-expertise-cib-corporate-investment-banking-?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "À analyser"
+      ],
+      "matchScore": 50,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 232547964,
+      "company": "Wavestone",
+      "title": "Stage de fin d'études - Consultant.e Financial Services / Terrain d’Expertise Finance",
+      "location": "Paris",
+      "contractType": "Intern",
+      "publishedAt": "2026-12-02T13:57:16.458Z",
+      "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164797270-stage-de-fin-d-etudes-consultant-e-financial-services-terrain-d-expertise-finance?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "À analyser"
+      ],
+      "matchScore": 50,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 212432458,
+      "company": "Wavestone",
+      "title": "Stage de fin d'études - Consultant.e Financial Services / Terrain d’Expertise Sustainability",
+      "location": "Paris",
+      "contractType": "Intern",
+      "publishedAt": "2026-12-02T13:56:04.580Z",
+      "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164800929-stage-de-fin-d-etudes-consultant-e-financial-services-terrain-d-expertise-sustainability?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "À analyser"
+      ],
+      "matchScore": 50,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 232490395,
+      "company": "Wavestone",
+      "title": "Stage de fin d'études - Consultant.e Financial Services / Terrain d’Expertise Insurance",
+      "location": "Paris",
+      "contractType": "Intern",
+      "publishedAt": "2026-12-02T13:54:46.898Z",
+      "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164799042-stage-de-fin-d-etudes-consultant-e-financial-services-terrain-d-expertise-insurance?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "À analyser"
+      ],
+      "matchScore": 50,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 212436240,
+      "company": "Wavestone",
+      "title": "Stage de fin d'études - Consultant.e Financial Services / Terrain d’Expertise Operational Resilience",
+      "location": "Paris",
+      "contractType": "Intern",
+      "publishedAt": "2026-12-02T13:53:34.243Z",
+      "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164800549-stage-de-fin-d-etudes-consultant-e-financial-services-terrain-d-expertise-operational-resilience?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "À analyser"
+      ],
+      "matchScore": 50,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 232520090,
+      "company": "Wavestone",
+      "title": "Stage de fin d'études - Consultant·e Financial Services - Terrain d'expertise Data, IA & Transformation SI",
+      "location": "Paris",
+      "contractType": "Intern",
+      "publishedAt": "2026-12-02T13:52:16.476Z",
+      "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164798075-stage-de-fin-d-etudes-consultant-e-financial-services-terrain-d-expertise-data-ia-transformation-si?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "À analyser"
+      ],
+      "matchScore": 50,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 232483723,
+      "company": "Wavestone",
+      "title": "Stage de fin d'études - Consultant.e Financial Services / Terrain d’Expertise Retail Banking",
+      "location": "Paris",
+      "contractType": "Intern",
+      "publishedAt": "2026-12-02T13:50:14.793Z",
+      "url": "https://jobs.smartrecruiters.com/Wavestone1/744000164799729-stage-de-fin-d-etudes-consultant-e-financial-services-terrain-d-expertise-retail-banking?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "À analyser"
+      ],
+      "matchScore": 50,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 1538905002,
+      "company": "Sopra Steria",
+      "title": "Ingénieur(e) Devops - Infrastructure - Nantes",
+      "location": "Saint-Herblain",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-02T13:48:26.323Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164798043-ingenieur-e-devops-infrastructure-nantes?oga=true",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "Agile"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 1538935883,
+      "company": "Sopra Steria",
+      "title": "Ingénieur(e) DevOps - Infrastructure - Rennes",
+      "location": "Cesson-Sévigné",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-02T13:48:01.751Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164799188-ingenieur-e-devops-infrastructure-rennes?oga=true",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "Agile"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
     {
       "id": 1535125420,
       "company": "Sopra Steria",
@@ -21,6 +208,40 @@
       "matchScore": 73,
       "status": "active",
       "source": "SmartRecruiters"
+    },
+    {
+      "id": 2110247292,
+      "company": "BNP Paribas",
+      "title": "Analyste Reporting Finance - Capital Market Products (H/F)",
+      "location": "Paris, Île-de-France, France",
+      "contractType": "Alternance",
+      "publishedAt": "2026-12-02",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/analyste-reporting-finance-capital-market-products-h-f",
+      "category": "Autre",
+      "remote": true,
+      "skills": [
+        "Excel"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "BNP Paribas Careers"
+    },
+    {
+      "id": 254934524,
+      "company": "BNP Paribas",
+      "title": "Analyst CPM Real Estate Capital Markets H/F",
+      "location": "Paris, Île-de-France, France",
+      "contractType": "Alternance",
+      "publishedAt": "2026-12-02",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/analyst-cpm-real-estate-capital-markets-h-f",
+      "category": "Project Management",
+      "remote": true,
+      "skills": [
+        "Excel"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "BNP Paribas Careers"
     },
     {
       "id": 1474946706,
@@ -74,44 +295,6 @@
       "matchScore": 58,
       "status": "active",
       "source": "SmartRecruiters"
-    },
-    {
-      "id": 71152236,
-      "company": "BNP Paribas",
-      "title": "Stage - Business Analyst Risque de Crédit (RWA & ECL) OPTIMA H/F",
-      "location": "Paris, Île-de-France, France",
-      "contractType": "Alternance",
-      "publishedAt": "2026-12-01",
-      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-business-analyst-risque-de-credit-rwa-ecl-optima-h-f",
-      "category": "Business Analyst",
-      "remote": true,
-      "skills": [
-        "SQL",
-        "Excel",
-        "Agile"
-      ],
-      "matchScore": 86,
-      "status": "active",
-      "source": "BNP Paribas Careers"
-    },
-    {
-      "id": 1653454434,
-      "company": "BNP Paribas",
-      "title": "Data Quality Analyst confirmé H/F",
-      "location": "Boulogne-Billancourt, Île-de-France, France",
-      "contractType": "Alternance",
-      "publishedAt": "2026-12-01",
-      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/data-quality-analyst-confirme-bi-data-visualisation-h-f",
-      "category": "Data",
-      "remote": true,
-      "skills": [
-        "SQL",
-        "Python",
-        "Tableau"
-      ],
-      "matchScore": 95,
-      "status": "active",
-      "source": "BNP Paribas Careers"
     },
     {
       "id": 350842288,
@@ -254,23 +437,6 @@
       "source": "SmartRecruiters"
     },
     {
-      "id": 706572029,
-      "company": "BNP Paribas",
-      "title": "Analyste Research Senior H/F",
-      "location": "Boulogne-Billancourt, Île-de-France, France",
-      "contractType": "Alternance",
-      "publishedAt": "2026-11-27",
-      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/analyste-research-senior-h-f",
-      "category": "Autre",
-      "remote": true,
-      "skills": [
-        "Excel"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "BNP Paribas Careers"
-    },
-    {
       "id": 676100825,
       "company": "Sopra Steria",
       "title": "Stage - Consultant(e) Technique SAP - SAP Excellence Center - Toulouse",
@@ -303,40 +469,6 @@
         "À analyser"
       ],
       "matchScore": 50,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 266608222,
-      "company": "Sopra Steria",
-      "title": "Ingénieur(e) DevOps - Infrastructure - Rennes",
-      "location": "Cesson-Sévigné",
-      "contractType": "Full-time",
-      "publishedAt": "2026-11-20T08:38:59.831Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162677081-ingenieur-e-devops-infrastructure-rennes?oga=true",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "Agile"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 266599690,
-      "company": "Sopra Steria",
-      "title": "Ingénieur(e) Devops - Infrastructure - Nantes",
-      "location": "Saint-Herblain",
-      "contractType": "Full-time",
-      "publishedAt": "2026-11-20T08:38:14.316Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000162677948-ingenieur-e-devops-infrastructure-nantes?oga=true",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "Agile"
-      ],
-      "matchScore": 53,
       "status": "active",
       "source": "SmartRecruiters"
     },
