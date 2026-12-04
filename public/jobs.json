@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-03T13:21:15.027Z",
-  "count": 86,
+  "generatedAt": "2026-12-04T08:35:26.988Z",
+  "count": 87,
   "jobs": [
+    {
+      "id": 1567737231,
+      "company": "Devoteam",
+      "title": "Product owner / Product manager (H/F)",
+      "location": "Marseille",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-04T08:08:57.760Z",
+      "url": "https://jobs.smartrecruiters.com/Devoteam/744000165181109-product-owner-product-manager-h-f-?oga=true",
+      "category": "Product",
+      "remote": false,
+      "skills": [
+        "Excel",
+        "Agile",
+        "Scrum"
+      ],
+      "matchScore": 71,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 354526954,
+      "company": "ALTAREA",
+      "title": "STAGE - Chargé(e) RH & Talents - F/H",
+      "location": "Paris",
+      "contractType": "Intern",
+      "publishedAt": "2026-12-03T13:43:11.981Z",
+      "url": "https://jobs.smartrecruiters.com/ALTAREA/744000165042437-stage-charge-e-rh-talents-f-h?oga=true",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "Excel"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
     {
       "id": 2074648840,
       "company": "Sopra Steria",
@@ -381,23 +417,6 @@
       "matchScore": 53,
       "status": "active",
       "source": "SmartRecruiters"
-    },
-    {
-      "id": 1864987794,
-      "company": "BNP Paribas",
-      "title": "Stage - Assistant Projet Diversité, Inclusion & Care H/F",
-      "location": "Nanterre, Île-de-France, France",
-      "contractType": "Alternance",
-      "publishedAt": "2026-11-30",
-      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-assistant-projet-diversite-inclusion-care-h-f",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "Excel"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "BNP Paribas Careers"
     },
     {
       "id": 1338354910,
