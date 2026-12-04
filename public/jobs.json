@@ -1,7 +1,109 @@
 {
-  "generatedAt": "2026-12-04T08:35:26.988Z",
-  "count": 87,
+  "generatedAt": "2026-12-04T17:56:32.059Z",
+  "count": 85,
   "jobs": [
+    {
+      "id": 2011759264,
+      "company": "Sopra Steria",
+      "title": "Ingénieur(e) - DevOps - Aeroline - Toulouse",
+      "location": "Colomiers",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-04T16:59:57.213Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165296508-ingenieur-e-devops-aeroline-toulouse?oga=true",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "Agile"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 2013640906,
+      "company": "Sopra Steria",
+      "title": "Tech Lead - Défense & Sécurité - Lille",
+      "location": "Villeneuve-d'Ascq",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-04T15:36:24.979Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165275004-tech-lead-defense-securite-lille?oga=true",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "Excel"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 2017214582,
+      "company": "Sopra Steria",
+      "title": "Reconversion Ingénieur(e) Informatique Java - Transport - Nantes",
+      "location": "Saint-Herblain",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-04T13:13:40.309Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165239198-reconversion-ingenieur-e-informatique-java-transport-nantes?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "Java"
+      ],
+      "matchScore": 50,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 411066616,
+      "company": "ALTAREA",
+      "title": "STAGE - Chargé(e) RH & Talents - F/H",
+      "location": "Paris",
+      "contractType": "Intern",
+      "publishedAt": "2026-12-04T13:12:53.338Z",
+      "url": "https://jobs.smartrecruiters.com/ALTAREA/744000165239099-stage-charge-e-rh-talents-f-h?oga=true",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "Excel"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 2017245520,
+      "company": "Sopra Steria",
+      "title": "Reconversion Ingénieur(e) Informatique Java - Services Publics - Nantes",
+      "location": "Saint-Herblain",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-04T13:08:35.560Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165238038-reconversion-ingenieur-e-informatique-java-services-publics-nantes?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "Java"
+      ],
+      "matchScore": 50,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 2019150066,
+      "company": "Sopra Steria",
+      "title": "Business Analyst - Services Publics - Île-de-France",
+      "location": "Courbevoie",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-04T11:07:47.864Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165216289-business-analyst-services-publics-ile-de-france?oga=true",
+      "category": "Business Analyst",
+      "remote": true,
+      "skills": [
+        "À analyser"
+      ],
+      "matchScore": 75,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
     {
       "id": 1567737231,
       "company": "Devoteam",
@@ -22,38 +124,40 @@
       "source": "SmartRecruiters"
     },
     {
-      "id": 354526954,
-      "company": "ALTAREA",
-      "title": "STAGE - Chargé(e) RH & Talents - F/H",
-      "location": "Paris",
-      "contractType": "Intern",
-      "publishedAt": "2026-12-03T13:43:11.981Z",
-      "url": "https://jobs.smartrecruiters.com/ALTAREA/744000165042437-stage-charge-e-rh-talents-f-h?oga=true",
-      "category": "Autre",
-      "remote": false,
+      "id": 1648546392,
+      "company": "BNP Paribas",
+      "title": "Stage - Business Analyst H/F",
+      "location": "Pantin, Île-de-France, France",
+      "contractType": "Alternance",
+      "publishedAt": "2026-12-04",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-business-analyst-h-f-2",
+      "category": "Business Analyst",
+      "remote": true,
       "skills": [
-        "Excel"
+        "Power BI",
+        "Excel",
+        "Tableau"
       ],
-      "matchScore": 53,
+      "matchScore": 83,
       "status": "active",
-      "source": "SmartRecruiters"
+      "source": "BNP Paribas Careers"
     },
     {
-      "id": 2074648840,
-      "company": "Sopra Steria",
-      "title": "Alternance - PMO / Assistant(e) Chef(fe) de Projet - Spatial - Toulouse",
-      "location": "Toulouse",
-      "contractType": "Intern",
-      "publishedAt": "2026-12-03T13:01:19.545Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165033468-alternance-pmo-assistant-e-chef-fe-de-projet-spatial-toulouse?oga=true",
-      "category": "Project Management",
-      "remote": false,
+      "id": 1691085334,
+      "company": "BNP Paribas",
+      "title": "Analyste de risques de marché - H/F",
+      "location": "Nanterre, Île-de-France, France",
+      "contractType": "Alternance",
+      "publishedAt": "2026-12-04",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/analyste-de-risques-de-marche-h-f",
+      "category": "Autre",
+      "remote": true,
       "skills": [
-        "À analyser"
+        "Python"
       ],
-      "matchScore": 60,
+      "matchScore": 50,
       "status": "active",
-      "source": "SmartRecruiters"
+      "source": "BNP Paribas Careers"
     },
     {
       "id": 232542347,
@@ -263,57 +367,6 @@
       "source": "BNP Paribas Careers"
     },
     {
-      "id": 254934524,
-      "company": "BNP Paribas",
-      "title": "Analyst CPM Real Estate Capital Markets H/F",
-      "location": "Paris, Île-de-France, France",
-      "contractType": "Alternance",
-      "publishedAt": "2026-12-02",
-      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/analyst-cpm-real-estate-capital-markets-h-f",
-      "category": "Project Management",
-      "remote": true,
-      "skills": [
-        "Excel"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "BNP Paribas Careers"
-    },
-    {
-      "id": 1474946706,
-      "company": "Sopra Steria",
-      "title": "Reconversion Ingénieur(e) Informatique Java - Transport - Nantes",
-      "location": "Saint-Herblain",
-      "contractType": "Full-time",
-      "publishedAt": "2026-12-01T10:09:53.152Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164520378-reconversion-ingenieur-e-informatique-java-transport-nantes?oga=true",
-      "category": "Project Management",
-      "remote": false,
-      "skills": [
-        "Java"
-      ],
-      "matchScore": 50,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 1474265419,
-      "company": "Sopra Steria",
-      "title": "Reconversion Ingénieur(e) Informatique Java - Services Publics - Nantes",
-      "location": "Saint-Herblain",
-      "contractType": "Full-time",
-      "publishedAt": "2026-12-01T10:04:12.226Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164518798-reconversion-ingenieur-e-informatique-java-services-publics-nantes?oga=true",
-      "category": "Project Management",
-      "remote": false,
-      "skills": [
-        "Java"
-      ],
-      "matchScore": 50,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
       "id": 1473215724,
       "company": "Sopra Steria",
       "title": "Ingénieur(e) DevOps - Infrastructure - Lille",
@@ -379,23 +432,6 @@
       "skills": [
         "Excel",
         "SAP"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 1391980694,
-      "company": "Sopra Steria",
-      "title": "Tech Lead - Défense & Sécurité - Lille",
-      "location": "Villeneuve-d'Ascq",
-      "contractType": "Full-time",
-      "publishedAt": "2026-11-30T09:30:17.979Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164255579-tech-lead-defense-securite-lille?oga=true",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "Excel"
       ],
       "matchScore": 53,
       "status": "active",
@@ -528,24 +564,6 @@
       "source": "SmartRecruiters"
     },
     {
-      "id": 1193669597,
-      "company": "Bosch Group",
-      "title": "Apprenti(e) Contrôleur(euse) de Gestion H/F/N",
-      "location": "Saint-Ouen-sur-Seine",
-      "contractType": "Contract",
-      "publishedAt": "2026-11-19T14:59:20.874Z",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000162535609-apprenti-e-controleur-euse-de-gestion-h-f-n?oga=true",
-      "category": "SI",
-      "remote": false,
-      "skills": [
-        "Excel",
-        "SAP"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
       "id": 300773934,
       "company": "Sopra Steria",
       "title": "Stage – Consultant(e) en Transformation de projets digitaux – Aeroline – Toulouse ",
@@ -673,23 +691,6 @@
         "Agile"
       ],
       "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 1214166963,
-      "company": "Sopra Steria",
-      "title": "Business Analyst - Services Publics - Île-de-France",
-      "location": "Courbevoie",
-      "contractType": "Full-time",
-      "publishedAt": "2026-11-13T09:30:17.303Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000161446401-business-analyst-services-publics-ile-de-france?oga=true",
-      "category": "Business Analyst",
-      "remote": true,
-      "skills": [
-        "À analyser"
-      ],
-      "matchScore": 75,
       "status": "active",
       "source": "SmartRecruiters"
     },
@@ -903,24 +904,6 @@
       "source": "SmartRecruiters"
     },
     {
-      "id": 1477833298,
-      "company": "Bosch Group",
-      "title": "Apprenti(e) assistant(e) gestionnaire commercial(e) et automatisation H/F/N",
-      "location": "Saint-Ouen-sur-Seine",
-      "contractType": "Full-time",
-      "publishedAt": "2026-10-23T14:13:12.876Z",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000157491838-apprenti-e-assistant-e-gestionnaire-commercial-e-et-automatisation-h-f-n?oga=true",
-      "category": "Project Management",
-      "remote": false,
-      "skills": [
-        "Excel",
-        "Tableau"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
       "id": 1363120750,
       "company": "Talan",
       "title": "AMOA SI / Chef de projet SI - Secteur Luxe (H/F)",
@@ -1056,23 +1039,6 @@
       "remote": false,
       "skills": [
         "Excel"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 1837588169,
-      "company": "Sopra Steria",
-      "title": "Ingénieur(e) - DevOps - Aeroline - Toulouse",
-      "location": "Colomiers",
-      "contractType": "Full-time",
-      "publishedAt": "2026-09-15T15:05:06.550Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000149642234-ingenieur-e-devops-aeroline-toulouse?oga=true",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "Agile"
       ],
       "matchScore": 53,
       "status": "active",
