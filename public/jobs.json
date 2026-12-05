@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-05T00:56:26.594Z",
-  "count": 85,
+  "generatedAt": "2026-12-05T09:01:20.305Z",
+  "count": 84,
   "jobs": [
     {
       "id": 2011759264,
@@ -122,25 +122,6 @@
       "matchScore": 71,
       "status": "active",
       "source": "SmartRecruiters"
-    },
-    {
-      "id": 1648546392,
-      "company": "BNP Paribas",
-      "title": "Stage - Business Analyst H/F",
-      "location": "Pantin, Île-de-France, France",
-      "contractType": "Alternance",
-      "publishedAt": "2026-12-04",
-      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/stage-business-analyst-h-f-2",
-      "category": "Business Analyst",
-      "remote": true,
-      "skills": [
-        "Power BI",
-        "Excel",
-        "Tableau"
-      ],
-      "matchScore": 83,
-      "status": "active",
-      "source": "BNP Paribas Careers"
     },
     {
       "id": 1691085334,
