@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-06T00:01:36.115Z",
-  "count": 84,
+  "generatedAt": "2026-12-06T07:28:57.741Z",
+  "count": 83,
   "jobs": [
     {
       "id": 2011759264,
@@ -122,23 +122,6 @@
       "matchScore": 71,
       "status": "active",
       "source": "SmartRecruiters"
-    },
-    {
-      "id": 1691085334,
-      "company": "BNP Paribas",
-      "title": "Analyste de risques de marché - H/F",
-      "location": "Nanterre, Île-de-France, France",
-      "contractType": "Alternance",
-      "publishedAt": "2026-12-04",
-      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/analyste-de-risques-de-marche-h-f",
-      "category": "Autre",
-      "remote": true,
-      "skills": [
-        "Python"
-      ],
-      "matchScore": 50,
-      "status": "active",
-      "source": "BNP Paribas Careers"
     },
     {
       "id": 232542347,
