@@ -1,7 +1,85 @@
 {
-  "generatedAt": "2026-12-06T23:20:24.489Z",
-  "count": 83,
+  "generatedAt": "2026-12-07T08:05:30.152Z",
+  "count": 87,
   "jobs": [
+    {
+      "id": 280693890,
+      "company": "BNP Paribas",
+      "title": "Graduate Programme Tech & Fonctions – CIB ITO&Functions, AI & IT Développeur IT, F/H",
+      "location": "Paris, Île-de-France, France",
+      "contractType": "Alternance",
+      "publishedAt": "2026-12-07",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/graduate-programme-tech-fonctions-cib-ito-functions-ai-it-developpeur-it-f-h",
+      "category": "Autre",
+      "remote": true,
+      "skills": [
+        "Excel",
+        "Python",
+        "Java"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "BNP Paribas Careers"
+    },
+    {
+      "id": 2071114355,
+      "company": "BNP Paribas",
+      "title": "Graduate Programme Tech – CIB ITO&Functions, Business Analyst, F/H",
+      "location": "Paris, Île-de-France, France",
+      "contractType": "Alternance",
+      "publishedAt": "2026-12-07",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/graduate-programme-tech-cib-ito-functions-business-analyst-f-h",
+      "category": "Business Analyst",
+      "remote": true,
+      "skills": [
+        "SQL",
+        "Excel",
+        "Python",
+        "Java"
+      ],
+      "matchScore": 83,
+      "status": "active",
+      "source": "BNP Paribas Careers"
+    },
+    {
+      "id": 280693890,
+      "company": "BNP Paribas",
+      "title": "Tech Graduate Programme – CIB ITO & Functions, AI & IT Developer, M/F",
+      "location": "Paris, Île-de-France, France",
+      "contractType": "Alternance",
+      "publishedAt": "2026-12-07",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/tech-graduate-programme-cib-ito-functions-ai-it-developer-m-f",
+      "category": "Data",
+      "remote": false,
+      "skills": [
+        "Excel",
+        "Python",
+        "Java"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "BNP Paribas Careers"
+    },
+    {
+      "id": 2071114355,
+      "company": "BNP Paribas",
+      "title": "Tech Graduate Programme – CIB ITO&Functions, Business Analyst (M/F)",
+      "location": "Paris, Île-de-France, France",
+      "contractType": "Alternance",
+      "publishedAt": "2026-12-07",
+      "url": "https://group.bnpparibas/emploi-carriere/offre-emploi/tech-functions-graduate-programme-cib-ito-business-analyst-m-f",
+      "category": "Business Analyst",
+      "remote": false,
+      "skills": [
+        "SQL",
+        "Excel",
+        "Python",
+        "Java"
+      ],
+      "matchScore": 83,
+      "status": "active",
+      "source": "BNP Paribas Careers"
+    },
     {
       "id": 2011759264,
       "company": "Sopra Steria",
