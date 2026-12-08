@@ -1,38 +1,41 @@
 {
-  "generatedAt": "2026-12-08T07:41:02.572Z",
-  "count": 84,
+  "generatedAt": "2026-12-08T20:24:12.495Z",
+  "count": 80,
   "jobs": [
     {
-      "id": 1875223112,
+      "id": 1815884190,
       "company": "Sopra Steria",
-      "title": "Reconversion Développeur/se Informatique - Java - Transport - Lyon",
-      "location": "Lyon",
+      "title": "Business Analyst - IT - Défense & Sécurité – Lille",
+      "location": "Villeneuve-d'Ascq",
       "contractType": "Full-time",
-      "publishedAt": "2026-12-07T10:39:06.533Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165721958-reconversion-developpeur-se-informatique-java-transport-lyon?oga=true",
-      "category": "Project Management",
+      "publishedAt": "2026-12-08T10:44:22.377Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165949471-business-analyst-it-defense-securite-lille?oga=true",
+      "category": "Business Analyst",
       "remote": false,
       "skills": [
-        "Java"
+        "À analyser"
       ],
-      "matchScore": 50,
+      "matchScore": 75,
       "status": "active",
       "source": "SmartRecruiters"
     },
     {
-      "id": 1875940986,
-      "company": "Sopra Steria",
-      "title": "Reconversion Ingénieur(e) développement - Java - Services Publics - Aix-en-Provence",
-      "location": "Aix-en-Provence",
+      "id": 1344238332,
+      "company": "Devoteam",
+      "title": "Product Owner Senior F/H",
+      "location": "Montpellier",
       "contractType": "Full-time",
-      "publishedAt": "2026-12-07T10:37:38.077Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165718651-reconversion-ingenieur-e-developpement-java-services-publics-aix-en-provence?oga=true",
-      "category": "Project Management",
+      "publishedAt": "2026-12-08T08:21:18.864Z",
+      "url": "https://jobs.smartrecruiters.com/Devoteam/744000165921836-product-owner-senior-f-h?oga=true",
+      "category": "Product",
       "remote": false,
       "skills": [
-        "Java"
+        "Excel",
+        "Agile",
+        "Jira",
+        "Scrum"
       ],
-      "matchScore": 50,
+      "matchScore": 71,
       "status": "active",
       "source": "SmartRecruiters"
     },
@@ -509,23 +512,6 @@
       "source": "SmartRecruiters"
     },
     {
-      "id": 174767219,
-      "company": "Devoteam",
-      "title": "Alternance - Assistant Manager H/F",
-      "location": "Levallois-Perret",
-      "contractType": "Part-time",
-      "publishedAt": "2026-11-19T15:27:19.886Z",
-      "url": "https://jobs.smartrecruiters.com/Devoteam/744000162536184-alternance-assistant-manager-h-f?oga=true",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "Excel"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
       "id": 298931613,
       "company": "Sopra Steria",
       "title": "Stage - Business Analyst /Tests - Services Publics - Toulouse",
@@ -597,26 +583,6 @@
       "source": "SmartRecruiters"
     },
     {
-      "id": 30791909,
-      "company": "Devoteam",
-      "title": "Product Owner Senior F/H",
-      "location": "Montpellier",
-      "contractType": "Full-time",
-      "publishedAt": "2026-11-17T09:26:41.198Z",
-      "url": "https://jobs.smartrecruiters.com/Devoteam/744000162029619-product-owner-senior-f-h?oga=true",
-      "category": "Product",
-      "remote": false,
-      "skills": [
-        "Excel",
-        "Agile",
-        "Jira",
-        "Scrum"
-      ],
-      "matchScore": 71,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
       "id": 30759385,
       "company": "Devoteam",
       "title": "Product Owner H/F",
@@ -676,23 +642,6 @@
       "source": "SmartRecruiters"
     },
     {
-      "id": 1215094228,
-      "company": "Sopra Steria",
-      "title": "Business Analyst - IT - Défense & Sécurité – Lille",
-      "location": "Villeneuve-d'Ascq",
-      "contractType": "Full-time",
-      "publishedAt": "2026-11-13T07:53:34.318Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000161436038-business-analyst-it-defense-securite-lille?oga=true",
-      "category": "Business Analyst",
-      "remote": false,
-      "skills": [
-        "À analyser"
-      ],
-      "matchScore": 75,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
       "id": 1952953394,
       "company": "Wavestone",
       "title": "Ingénieur d'affaires • Stage de fin d'études • IA & Transformation • Grands comptes",
@@ -717,23 +666,6 @@
       "contractType": "Intern",
       "publishedAt": "2026-11-02T13:05:01.892Z",
       "url": "https://jobs.smartrecruiters.com/Wavestone1/744000159131411-stage-de-fin-d-etudes-alternance-transport-imaginez-et-accompagnez-les-mobilites-de-demain?oga=true",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "Excel"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 951624650,
-      "company": "Sopra Steria",
-      "title": "Incident Manager - Services financiers- Île-de-France",
-      "location": "Courbevoie",
-      "contractType": "Full-time",
-      "publishedAt": "2026-10-30T14:51:05.835Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000158768438-incident-manager-services-financiers-ile-de-france?oga=true",
       "category": "Autre",
       "remote": false,
       "skills": [
