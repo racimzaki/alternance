@@ -1,7 +1,41 @@
 {
-  "generatedAt": "2026-12-09T05:42:00.749Z",
-  "count": 80,
+  "generatedAt": "2026-12-09T20:54:47.739Z",
+  "count": 79,
   "jobs": [
+    {
+      "id": 1157533835,
+      "company": "Sopra Steria",
+      "title": "Reconversion Ingénieur(e) Informatique Java - Services Publics - Nantes",
+      "location": "Saint-Herblain",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-09T08:20:02.976Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000166145378-reconversion-ingenieur-e-informatique-java-services-publics-nantes?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "Java"
+      ],
+      "matchScore": 50,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 1157563626,
+      "company": "Sopra Steria",
+      "title": "Reconversion Ingénieur(e) Informatique Java - Transport - Nantes",
+      "location": "Saint-Herblain",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-09T08:15:21.547Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000166144378-reconversion-ingenieur-e-informatique-java-transport-nantes?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "Java"
+      ],
+      "matchScore": 50,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
     {
       "id": 1815884190,
       "company": "Sopra Steria",
@@ -93,23 +127,6 @@
       "source": "SmartRecruiters"
     },
     {
-      "id": 2017214582,
-      "company": "Sopra Steria",
-      "title": "Reconversion Ingénieur(e) Informatique Java - Transport - Nantes",
-      "location": "Saint-Herblain",
-      "contractType": "Full-time",
-      "publishedAt": "2026-12-04T13:13:40.309Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165239198-reconversion-ingenieur-e-informatique-java-transport-nantes?oga=true",
-      "category": "Project Management",
-      "remote": false,
-      "skills": [
-        "Java"
-      ],
-      "matchScore": 50,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
       "id": 411066616,
       "company": "ALTAREA",
       "title": "STAGE - Chargé(e) RH & Talents - F/H",
@@ -123,23 +140,6 @@
         "Excel"
       ],
       "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 2017245520,
-      "company": "Sopra Steria",
-      "title": "Reconversion Ingénieur(e) Informatique Java - Services Publics - Nantes",
-      "location": "Saint-Herblain",
-      "contractType": "Full-time",
-      "publishedAt": "2026-12-04T13:08:35.560Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165238038-reconversion-ingenieur-e-informatique-java-services-publics-nantes?oga=true",
-      "category": "Project Management",
-      "remote": false,
-      "skills": [
-        "Java"
-      ],
-      "matchScore": 50,
       "status": "active",
       "source": "SmartRecruiters"
     },
@@ -1109,23 +1109,6 @@
         "Excel"
       ],
       "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 321555048,
-      "company": "Bosch Group",
-      "title": "Apprenti Contrôleur de gestion industriel H/F/N",
-      "location": "Saint-Thégonnec Loc-Eguiner",
-      "contractType": "Full-time",
-      "publishedAt": "2026-08-11T06:19:58.899Z",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000142794470-apprenti-controleur-de-gestion-industriel-h-f-n?oga=true",
-      "category": "SI",
-      "remote": false,
-      "skills": [
-        "SAP"
-      ],
-      "matchScore": 50,
       "status": "active",
       "source": "SmartRecruiters"
     },
