@@ -1,7 +1,28 @@
 {
-  "generatedAt": "2026-12-09T20:54:47.739Z",
+  "generatedAt": "2026-12-10T09:33:27.505Z",
   "count": 79,
   "jobs": [
+    {
+      "id": 1075457838,
+      "company": "Sopra Steria",
+      "title": "Stage - Consultant(e) fonctionnel(le) Oracle - Aix-en-Provence",
+      "location": "Aix-en-Provence",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-10T09:18:55.824Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000166401532-stage-consultant-e-fonctionnel-le-oracle-aix-en-provence?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "SQL",
+        "Excel",
+        "Agile",
+        "SAP",
+        "Java"
+      ],
+      "matchScore": 61,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
     {
       "id": 1157533835,
       "company": "Sopra Steria",
@@ -792,27 +813,6 @@
         "À analyser"
       ],
       "matchScore": 50,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 1839125356,
-      "company": "Sopra Steria",
-      "title": "Stage - Consultant(e) fonctionnel(le) Oracle - Aix-en-Provence",
-      "location": "Aix-en-Provence",
-      "contractType": "Full-time",
-      "publishedAt": "2026-10-26T10:16:05.202Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000157768767-stage-consultant-e-fonctionnel-le-oracle-aix-en-provence?oga=true",
-      "category": "Project Management",
-      "remote": false,
-      "skills": [
-        "SQL",
-        "Excel",
-        "Agile",
-        "SAP",
-        "Java"
-      ],
-      "matchScore": 61,
       "status": "active",
       "source": "SmartRecruiters"
     },
