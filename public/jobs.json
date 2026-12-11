@@ -1,7 +1,24 @@
 {
-  "generatedAt": "2026-12-10T09:33:27.505Z",
-  "count": 79,
+  "generatedAt": "2026-12-11T03:24:34.711Z",
+  "count": 80,
   "jobs": [
+    {
+      "id": 1075342458,
+      "company": "Sopra Steria",
+      "title": "Reconversion Ingénieur(e) développement - Java - Services Publics - Aix-en-Provence",
+      "location": "Aix-en-Provence",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-10T09:39:19.624Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000166405150-reconversion-ingenieur-e-developpement-java-services-publics-aix-en-provence?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "Java"
+      ],
+      "matchScore": 50,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
     {
       "id": 1075457838,
       "company": "Sopra Steria",
