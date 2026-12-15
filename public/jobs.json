@@ -1,7 +1,26 @@
 {
-  "generatedAt": "2026-12-14T07:50:26.095Z",
-  "count": 80,
+  "generatedAt": "2026-12-15T05:03:43.858Z",
+  "count": 77,
   "jobs": [
+    {
+      "id": 952596772,
+      "company": "Sopra Steria",
+      "title": "Ingénieur(e) DevOps - Infrastructure - Lille",
+      "location": "Villeneuve-d'Ascq",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-14T08:39:00.925Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000166892868-ingenieur-e-devops-infrastructure-lille?oga=true",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "SQL",
+        "Agile",
+        "Scrum"
+      ],
+      "matchScore": 58,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
     {
       "id": 1016382158,
       "company": "Sopra Steria",
@@ -404,25 +423,6 @@
         "Java"
       ],
       "matchScore": 73,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 1473215724,
-      "company": "Sopra Steria",
-      "title": "Ingénieur(e) DevOps - Infrastructure - Lille",
-      "location": "Villeneuve-d'Ascq",
-      "contractType": "Full-time",
-      "publishedAt": "2026-12-01T09:02:30.640Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164504004-ingenieur-e-devops-infrastructure-lille?oga=true",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "SQL",
-        "Agile",
-        "Scrum"
-      ],
-      "matchScore": 58,
       "status": "active",
       "source": "SmartRecruiters"
     },
@@ -868,23 +868,6 @@
       "source": "SmartRecruiters"
     },
     {
-      "id": 2019053292,
-      "company": "Ubisoft",
-      "title": "Talent Acquisition & Campus Assistant – Stage (6 mois) Janvier 2027 (F/H/NB)",
-      "location": "Paris",
-      "contractType": "Intern",
-      "publishedAt": "2026-10-07T13:51:51.271Z",
-      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000154109855-talent-acquisition-campus-assistant-stage-6-mois-janvier-2027-f-h-nb-?oga=true",
-      "category": "Project Management",
-      "remote": false,
-      "skills": [
-        "À analyser"
-      ],
-      "matchScore": 50,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
       "id": 1183758288,
       "company": "Sopra Steria",
       "title": "Développeur/se - Full Stack - Défense & Sécurité - Ile de France",
@@ -954,40 +937,6 @@
         "Java"
       ],
       "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 920488031,
-      "company": "Devoteam",
-      "title": "Internal Communication Apprentice",
-      "location": "Levallois-Perret",
-      "contractType": "Full-time",
-      "publishedAt": "2026-09-18T15:19:37.959Z",
-      "url": "https://jobs.smartrecruiters.com/Devoteam/744000150405209-internal-communication-apprentice?oga=true",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "Excel"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 797438592,
-      "company": "Ubisoft",
-      "title": "Campus & Talent Acquisition Assistant – Stage (6 mois) Janvier 2027 (F/H/NB)",
-      "location": "Paris",
-      "contractType": "Intern",
-      "publishedAt": "2026-09-15T12:10:06.336Z",
-      "url": "https://jobs.smartrecruiters.com/Ubisoft2/744000149585699-campus-talent-acquisition-assistant-stage-6-mois-janvier-2027-f-h-nb-?oga=true",
-      "category": "Project Management",
-      "remote": false,
-      "skills": [
-        "À analyser"
-      ],
-      "matchScore": 50,
       "status": "active",
       "source": "SmartRecruiters"
     },
