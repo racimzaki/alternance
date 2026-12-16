@@ -1,7 +1,61 @@
 {
-  "generatedAt": "2026-12-15T05:03:43.858Z",
+  "generatedAt": "2026-12-16T01:08:57.498Z",
   "count": 77,
   "jobs": [
+    {
+      "id": 242381315,
+      "company": "Sopra Steria",
+      "title": "Reconversion Ingénieur(e) Informatique Java - Services Publics - Nantes",
+      "location": "Saint-Herblain",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-15T14:54:24.742Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167233649-reconversion-ingenieur-e-informatique-java-services-publics-nantes?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "Java"
+      ],
+      "matchScore": 50,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 242322761,
+      "company": "Sopra Steria",
+      "title": "Reconversion Ingénieur(e) Informatique Java - Transport - Nantes",
+      "location": "Saint-Herblain",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-15T14:48:41.280Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167235524-reconversion-ingenieur-e-informatique-java-transport-nantes?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "Java"
+      ],
+      "matchScore": 50,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 271873569,
+      "company": "Sopra Steria",
+      "title": "Développeur/se Java - Défense & Sécurité – Lille",
+      "location": "Villeneuve-d'Ascq",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-15T10:29:11.494Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000167125708-developpeur-se-java-defense-securite-lille?oga=true",
+      "category": "Product",
+      "remote": false,
+      "skills": [
+        "SQL",
+        "Agile",
+        "Jira",
+        "Java"
+      ],
+      "matchScore": 73,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
     {
       "id": 952596772,
       "company": "Sopra Steria",
@@ -75,40 +129,6 @@
         "Java"
       ],
       "matchScore": 61,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 1157533835,
-      "company": "Sopra Steria",
-      "title": "Reconversion Ingénieur(e) Informatique Java - Services Publics - Nantes",
-      "location": "Saint-Herblain",
-      "contractType": "Full-time",
-      "publishedAt": "2026-12-09T08:20:02.976Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000166145378-reconversion-ingenieur-e-informatique-java-services-publics-nantes?oga=true",
-      "category": "Project Management",
-      "remote": false,
-      "skills": [
-        "Java"
-      ],
-      "matchScore": 50,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 1157563626,
-      "company": "Sopra Steria",
-      "title": "Reconversion Ingénieur(e) Informatique Java - Transport - Nantes",
-      "location": "Saint-Herblain",
-      "contractType": "Full-time",
-      "publishedAt": "2026-12-09T08:15:21.547Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000166144378-reconversion-ingenieur-e-informatique-java-transport-nantes?oga=true",
-      "category": "Project Management",
-      "remote": false,
-      "skills": [
-        "Java"
-      ],
-      "matchScore": 50,
       "status": "active",
       "source": "SmartRecruiters"
     },
@@ -403,26 +423,6 @@
         "Agile"
       ],
       "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 1535125420,
-      "company": "Sopra Steria",
-      "title": "Développeur/se Java - Défense & Sécurité – Lille",
-      "location": "Villeneuve-d'Ascq",
-      "contractType": "Full-time",
-      "publishedAt": "2026-12-02T09:47:36.395Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000164755453-developpeur-se-java-defense-securite-lille?oga=true",
-      "category": "Product",
-      "remote": false,
-      "skills": [
-        "SQL",
-        "Agile",
-        "Jira",
-        "Java"
-      ],
-      "matchScore": 73,
       "status": "active",
       "source": "SmartRecruiters"
     },
