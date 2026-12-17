@@ -1,7 +1,24 @@
 {
-  "generatedAt": "2026-12-17T02:22:32.594Z",
-  "count": 77,
+  "generatedAt": "2026-12-17T09:46:14.228Z",
+  "count": 78,
   "jobs": [
+    {
+      "id": 343265169,
+      "company": "Devoteam",
+      "title": "Alternance - Assistant Manager H/F",
+      "location": "Levallois-Perret",
+      "contractType": "Part-time",
+      "publishedAt": "2026-12-17T08:19:00.565Z",
+      "url": "https://jobs.smartrecruiters.com/Devoteam/744000167609030-alternance-assistant-manager-h-f?oga=true",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "Excel"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
     {
       "id": 1981481442,
       "company": "Wavestone",
