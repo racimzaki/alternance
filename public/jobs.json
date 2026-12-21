@@ -1,7 +1,43 @@
 {
-  "generatedAt": "2026-12-21T07:18:50.884Z",
+  "generatedAt": "2026-12-21T17:54:23.291Z",
   "count": 79,
   "jobs": [
+    {
+      "id": 646936610,
+      "company": "Sopra Steria",
+      "title": "Tech Lead - Défense & Sécurité - Lille",
+      "location": "Villeneuve-d'Ascq",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-21T14:54:30.015Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168252309-tech-lead-defense-securite-lille?oga=true",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "Excel"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 645153055,
+      "company": "Sopra Steria",
+      "title": "Ingénieur développeur fullstack Java/Angular - Services Financiers - Angers",
+      "location": "Angers",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-21T13:47:11.584Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168234728-ingenieur-developpeur-fullstack-java-angular-services-financiers-angers?oga=true",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "Excel",
+        "Agile",
+        "Java"
+      ],
+      "matchScore": 56,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
     {
       "id": 66828842,
       "company": "Sopra Steria",
@@ -145,25 +181,6 @@
       "source": "SmartRecruiters"
     },
     {
-      "id": 1016382158,
-      "company": "Sopra Steria",
-      "title": "Ingénieur développeur fullstack Java/Angular - Services Financiers - Angers",
-      "location": "Angers",
-      "contractType": "Full-time",
-      "publishedAt": "2026-12-11T10:20:25.504Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000166620575-ingenieur-developpeur-fullstack-java-angular-services-financiers-angers?oga=true",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "Excel",
-        "Agile",
-        "Java"
-      ],
-      "matchScore": 56,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
       "id": 1075342458,
       "company": "Sopra Steria",
       "title": "Reconversion Ingénieur(e) développement - Java - Services Publics - Aix-en-Provence",
@@ -250,23 +267,6 @@
       "remote": false,
       "skills": [
         "Agile"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 2013640906,
-      "company": "Sopra Steria",
-      "title": "Tech Lead - Défense & Sécurité - Lille",
-      "location": "Villeneuve-d'Ascq",
-      "contractType": "Full-time",
-      "publishedAt": "2026-12-04T15:36:24.979Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165275004-tech-lead-defense-securite-lille?oga=true",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "Excel"
       ],
       "matchScore": 53,
       "status": "active",
