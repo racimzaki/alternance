@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-22T07:31:25.606Z",
-  "count": 79,
+  "generatedAt": "2026-12-22T15:52:08.693Z",
+  "count": 78,
   "jobs": [
     {
       "id": 646936610,
@@ -52,24 +52,6 @@
         "Java"
       ],
       "matchScore": 50,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 1022609214,
-      "company": "Bosch Group",
-      "title": "Apprenti(e) assistant(e) gestionnaire commercial(e) et automatisation H/F/N",
-      "location": "Saint-Ouen-sur-Seine",
-      "contractType": "Full-time",
-      "publishedAt": "2026-12-17T09:57:54.049Z",
-      "url": "https://jobs.smartrecruiters.com/BoschGroup/744000167631589-apprenti-e-assistant-e-gestionnaire-commercial-e-et-automatisation-h-f-n?oga=true",
-      "category": "Project Management",
-      "remote": false,
-      "skills": [
-        "Excel",
-        "Tableau"
-      ],
-      "matchScore": 53,
       "status": "active",
       "source": "SmartRecruiters"
     },
