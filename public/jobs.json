@@ -1,7 +1,24 @@
 {
-  "generatedAt": "2026-12-23T09:56:45.335Z",
-  "count": 78,
+  "generatedAt": "2026-12-23T17:15:35.430Z",
+  "count": 79,
   "jobs": [
+    {
+      "id": 786539276,
+      "company": "Sopra Steria",
+      "title": "Reconversion Développeur/se Informatique - Java - Transport - Lyon",
+      "location": "Lyon",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-23T10:49:44.398Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168717543-reconversion-developpeur-se-informatique-java-transport-lyon?oga=true",
+      "category": "Project Management",
+      "remote": false,
+      "skills": [
+        "Java"
+      ],
+      "matchScore": 50,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
     {
       "id": 646936610,
       "company": "Sopra Steria",
