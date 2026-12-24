@@ -1,7 +1,41 @@
 {
-  "generatedAt": "2026-12-24T10:19:04.592Z",
+  "generatedAt": "2026-12-24T17:43:19.678Z",
   "count": 79,
   "jobs": [
+    {
+      "id": 842786519,
+      "company": "Sopra Steria",
+      "title": "Tech Lead - Défense & Sécurité - Lille",
+      "location": "Villeneuve-d'Ascq",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-24T15:38:44.231Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168904719-tech-lead-defense-securite-lille?oga=true",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "Excel"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
+    {
+      "id": 948864649,
+      "company": "Wavestone",
+      "title": "Quel rôle doit jouer le CTO/CIO Office de demain pour répondre aux nouveaux défis technologiques, organisationnels et stratégiques des DSI à l'ère de l'Intelligence Artificielle ? (SFE)",
+      "location": "Paris",
+      "contractType": "Intern",
+      "publishedAt": "2026-12-24T13:55:10.667Z",
+      "url": "https://jobs.smartrecruiters.com/Wavestone1/744000168897979-quel-role-doit-jouer-le-cto-cio-office-de-demain-pour-repondre-aux-nouveaux-defis-technologiques-organisationnels-et-strategiques-des-dsi-a-l-ere-de-l-intelligence-artificielle-sfe-?oga=true",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "Excel"
+      ],
+      "matchScore": 53,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
     {
       "id": 820503098,
       "company": "Sopra Steria",
@@ -35,23 +69,6 @@
         "Java"
       ],
       "matchScore": 50,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 646936610,
-      "company": "Sopra Steria",
-      "title": "Tech Lead - Défense & Sécurité - Lille",
-      "location": "Villeneuve-d'Ascq",
-      "contractType": "Full-time",
-      "publishedAt": "2026-12-21T14:54:30.015Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168252309-tech-lead-defense-securite-lille?oga=true",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "Excel"
-      ],
-      "matchScore": 53,
       "status": "active",
       "source": "SmartRecruiters"
     },
@@ -97,23 +114,6 @@
       "contractType": "Intern",
       "publishedAt": "2026-12-16T08:15:03.627Z",
       "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167373815-ia-si-consultant-e-junior-cto-advisory-stage-de-fin-d-etudes?oga=true",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "Excel"
-      ],
-      "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 1981486057,
-      "company": "Wavestone",
-      "title": "Quel rôle doit jouer le CTO/CIO Office de demain pour répondre aux nouveaux défis technologiques, organisationnels et stratégiques des DSI à l'ère de l'Intelligence Artificielle ? (SFE)",
-      "location": "Paris",
-      "contractType": "Intern",
-      "publishedAt": "2026-12-16T08:04:22.200Z",
-      "url": "https://jobs.smartrecruiters.com/Wavestone1/744000167373379-quel-role-doit-jouer-le-cto-cio-office-de-demain-pour-repondre-aux-nouveaux-defis-technologiques-organisationnels-et-strategiques-des-dsi-a-l-ere-de-l-intelligence-artificielle-sfe-?oga=true",
       "category": "Autre",
       "remote": false,
       "skills": [
