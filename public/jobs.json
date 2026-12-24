@@ -1,7 +1,26 @@
 {
-  "generatedAt": "2026-12-24T02:36:37.428Z",
+  "generatedAt": "2026-12-24T10:19:04.592Z",
   "count": 79,
   "jobs": [
+    {
+      "id": 820503098,
+      "company": "Sopra Steria",
+      "title": "Ingénieur développeur fullstack Java/Angular - Services Financiers - Angers",
+      "location": "Angers",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-24T09:24:58.698Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168870798-ingenieur-developpeur-fullstack-java-angular-services-financiers-angers?oga=true",
+      "category": "Autre",
+      "remote": false,
+      "skills": [
+        "Excel",
+        "Agile",
+        "Java"
+      ],
+      "matchScore": 56,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
     {
       "id": 786539276,
       "company": "Sopra Steria",
@@ -33,25 +52,6 @@
         "Excel"
       ],
       "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 645153055,
-      "company": "Sopra Steria",
-      "title": "Ingénieur développeur fullstack Java/Angular - Services Financiers - Angers",
-      "location": "Angers",
-      "contractType": "Full-time",
-      "publishedAt": "2026-12-21T13:47:11.584Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000168234728-ingenieur-developpeur-fullstack-java-angular-services-financiers-angers?oga=true",
-      "category": "Autre",
-      "remote": false,
-      "skills": [
-        "Excel",
-        "Agile",
-        "Java"
-      ],
-      "matchScore": 56,
       "status": "active",
       "source": "SmartRecruiters"
     },
