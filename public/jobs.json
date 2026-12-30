@@ -1,7 +1,24 @@
 {
-  "generatedAt": "2026-12-30T06:21:10.712Z",
+  "generatedAt": "2026-12-30T15:06:52.488Z",
   "count": 79,
   "jobs": [
+    {
+      "id": 1565868020,
+      "company": "Sopra Steria",
+      "title": "Business Analyst - Services Publics - Île-de-France",
+      "location": "Courbevoie",
+      "contractType": "Full-time",
+      "publishedAt": "2026-12-30T11:08:55.601Z",
+      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000169383150-business-analyst-services-publics-ile-de-france?oga=true",
+      "category": "Business Analyst",
+      "remote": true,
+      "skills": [
+        "À analyser"
+      ],
+      "matchScore": 75,
+      "status": "active",
+      "source": "SmartRecruiters"
+    },
     {
       "id": 261825692,
       "company": "Wavestone",
@@ -285,23 +302,6 @@
         "Excel"
       ],
       "matchScore": 53,
-      "status": "active",
-      "source": "SmartRecruiters"
-    },
-    {
-      "id": 2019150066,
-      "company": "Sopra Steria",
-      "title": "Business Analyst - Services Publics - Île-de-France",
-      "location": "Courbevoie",
-      "contractType": "Full-time",
-      "publishedAt": "2026-12-04T11:07:47.864Z",
-      "url": "https://jobs.smartrecruiters.com/SopraSteria1/744000165216289-business-analyst-services-publics-ile-de-france?oga=true",
-      "category": "Business Analyst",
-      "remote": true,
-      "skills": [
-        "À analyser"
-      ],
-      "matchScore": 75,
       "status": "active",
       "source": "SmartRecruiters"
     },
